@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai
+langchain
+faiss-cpu
+pypdf
+python-docx
+pandas
+streamlit
+python-dotenv
